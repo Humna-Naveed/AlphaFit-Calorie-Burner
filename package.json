@@ -1,0 +1,11 @@
+{
+  "name": "alphafit-calorie-burner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MET-based calorie calculation utility for AlphaFit",
+  "main": "src/calorieCalculator.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  }
+}
